@@ -1,1 +1,5 @@
-Something about LaTeX
+LaTeX ist ein Programm um Texte (unter anderem) schön und standardisiert zu formatieren. Anders als in herkömmlichen Textverarbeitungsprogrammen, beschreibt man das Aussehen des Dokumentes im Text. Statt beispielsweise auf ein fettes „**B**“ zu drücken und „**Beispieltext**“ zu schreiben, schreibt man in LaTeX „\textbf{Beispieltext}“.
+
+Befehle beginnen fast immer mit einem Backslash „\“. Diese erscheinen nicht in dem erzeugten Dokument bzw. PDF und können insbesondere bei Sichtung des Vergleichs der gültigen mit der geplanten Fassung ignoriert werden. Das entstehende Dokument ist jeweils in der Datei „Satzung.pdf“ zu finden.
+
+Der Vorteil: Es lässt sich jede Änderung an der Satzung speichern und auch im Nachhinein abrufen und mit anderen Fassungen vergleichen. Diese automatisierten Vergleiche sind auf Basis herkömmlicher Textverarbeitungsprogramme nicht ohne Weiteres möglich.
